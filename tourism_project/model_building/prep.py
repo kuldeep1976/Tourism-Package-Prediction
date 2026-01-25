@@ -27,7 +27,7 @@ df.drop(columns=['CustomerID'], inplace=True)
 
 # Encode categorical columns
 label_encoder = LabelEncoder()
-categorical_cols = ['TypeofContact', 'Occupation', 'Gender', 'MaritalStatus', 'ProductPitched', 'CityTier', 'Passport', 'OwnCar']
+categorical_cols = ['TypeofContact', 'Occupation', 'Gender', 'MaritalStatus', 'ProductPitched', 'CityTier', 'Passport', 'OwnCar','Designation']
 for col in categorical_cols:
     df[col] = label_encoder.fit_transform(df[col])
 
